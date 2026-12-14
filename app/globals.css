@@ -1,0 +1,85 @@
+/* ===== 색상·글꼴 — 여기만 바꾸면 사이트 전체 분위기가 바뀝니다 ===== */
+:root {
+  --bg: #15172b;
+  --bg-2: #1d2040;
+  --line: #34385e;
+  --text: #f4efe6;
+  --muted: #c9c5d9;
+  --faint: #a9a5be;
+  --accent: #e8553a;
+  --accent-soft: #ffb199;
+  --font-body: "Noto Sans KR", system-ui, sans-serif;
+  --font-display: "Black Han Sans", "Noto Sans KR", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; }
+a { color: var(--text); }
+a:hover { color: var(--accent-soft); }
+h1, h2, h3, p { margin: 0; }
+
+.container { max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.container.narrow { max-width: 640px; }
+.band { background: var(--bg-2); }
+.section { padding-top: 88px; padding-bottom: 88px; }
+.display { font-family: var(--font-display); font-weight: 400; line-height: 1.15; }
+.h2 { font-family: var(--font-display); font-weight: 400; font-size: 40px; margin-bottom: 32px; }
+.eyebrow { font-size: 13px; font-weight: 700; color: var(--accent-soft); }
+.muted { color: var(--muted); }
+.faint { color: var(--faint); font-size: 14px; }
+
+/* 헤더 */
+.site-header { border-bottom: 1px solid #2c2f4d; }
+.site-header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 18px; padding-bottom: 18px; }
+.logo { font-family: var(--font-display); font-size: 28px; letter-spacing: 2px; text-decoration: none; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; }
+.nav-links a { text-decoration: none; padding: 10px 0; }
+.pill { padding: 10px 16px !important; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent-soft) !important; }
+
+/* 버튼 */
+.btn { display: inline-block; padding: 14px 28px; border-radius: 10px; font: inherit; font-weight: 700; text-decoration: none; border: 1px solid transparent; cursor: pointer; }
+.btn-primary { background: var(--accent); color: var(--bg); }
+.btn-primary:hover { color: var(--bg); filter: brightness(1.08); }
+.btn-ghost { background: transparent; color: var(--text); border-color: #4a4e78; }
+.btn-small { padding: 8px 14px; font-size: 14px; }
+.btn-danger { background: transparent; color: #ff9d8a; border-color: #6b3a3a; }
+.btn-discord { background: #5865f2; color: #fff; font-size: 17px; padding: 16px 32px; }
+.btn-discord:hover { color: #fff; filter: brightness(1.08); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* 카드·격자 */
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-4 { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card { background: var(--bg-2); border-radius: 16px; padding: 28px; }
+.card-outline { border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.card h3 { font-size: 22px; margin: 6px 0 8px; }
+a.card { display: block; text-decoration: none; }
+a.card:hover { outline: 1px solid var(--accent); }
+
+/* 목록 */
+.rows > div { display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-top: 1px solid var(--line); }
+.rows > div:last-child { border-bottom: 1px solid var(--line); }
+.rows .when { width: 120px; font-weight: 700; color: var(--accent-soft); }
+.rows .what { flex: 1 1 300px; }
+
+.tag { display: inline-block; padding: 2px 10px; margin-right: 10px; background: var(--accent); color: var(--bg); font-size: 12px; font-weight: 700; border-radius: 999px; vertical-align: 2px; }
+.tag-quiet { background: #34385e; color: var(--text); }
+.alert { margin-top: 20px; padding: 14px 18px; border: 1px solid var(--accent); border-radius: 10px; color: var(--accent-soft); }
+.body-text { white-space: pre-wrap; color: var(--muted); }
+
+/* 입력 양식 (관리자 화면) */
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; }
+.form input[type="text"], .form input[type="url"], .form input[type="date"], .form textarea, .form select {
+  width: 100%; padding: 12px 14px; font: inherit; font-weight: 400; color: var(--text);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+}
+.form textarea { min-height: 140px; resize: vertical; }
+.check { display: flex !important; grid-template-columns: none; align-items: center; gap: 8px !important; font-weight: 400 !important; }
+.check input { width: 18px; height: 18px; }
+.admin-item { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+.admin-item form { display: inline; }
+.admin-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 40px; }
+
+.site-footer { border-top: 1px solid #2c2f4d; }
+.site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 32px; padding-bottom: 32px; font-size: 14px; color: var(--faint); }
